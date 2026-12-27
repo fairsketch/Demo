@@ -1,0 +1,19 @@
+/* loaded only on the plugin's pages (demo_load_css). Colors come from the app's theme */
+
+.demo-welcome-image {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+
+.demo-welcome-message {
+    font-size: 15px;
+}
+
+.demo-image-preview {
+    max-width: 200px;
+    max-height: 120px;
+    border-radius: 6px;
+}
